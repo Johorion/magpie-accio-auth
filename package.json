@@ -1,0 +1,63 @@
+{
+  "name": "@johorion/magpie-accio-auth",
+  "version": "0.1.9",
+  "description": "阿里 Accio Work 的订阅额度，在 magpie 里当成 OpenAI 对话来用：Qwen、GLM、DeepSeek、MiniMax、Kimi 都能选，登录用阿里账号，积分桶读的是账号真实数据，每个模型自带计费倍率。非官方。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "scripts": {
+    "publish:npm": "node publish-npm.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "score": "node scripts/score.mjs",
+    "maintenance": "node scripts/check-maintenance.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "src",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "CHECKLIST.md",
+    "AGENTS.md",
+    "MAINTENANCE.md",
+    "NOTICE.md",
+    "LICENSE",
+    "publish-npm.mjs",
+    "registry-entry.json",
+    "tests"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "opencode-auth",
+    "provider",
+    "auth",
+    "accio",
+    "accio-work",
+    "alibaba",
+    "qwen",
+    "glm",
+    "deepseek"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-accio-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-accio-auth/issues"
+  },
+  "homepage": "https://github.com/Johorion/magpie-accio-auth#readme",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "magpie": {
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMTAxYTI2Ii8+PHBhdGggZD0iTTY0IDI2IEw5NiAxMDIgSDgwIEw3MiA4MiBINTYgTDQ4IDEwMiBIMzIgWiBNNjAgNjggSDY4IEw2NCA1MiBaIiBmaWxsPSIjZmY3YTQ1Ii8+PC9zdmc+",
+    "maxConcurrency": 3
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

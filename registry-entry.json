@@ -1,0 +1,11 @@
+{
+  "package": "accio-auth",
+  "name": "Accio",
+  "providers": [
+    "accio"
+  ],
+  "summary": {
+    "en": "Accio Work subscription models (Qwen, GLM, DeepSeek, MiniMax, Kimi and more) served to magpie as OpenAI chat, signed in with an Alibaba account, with credit buckets and per-model multipliers read from the account.",
+    "zh": "阿里 Accio Work 的订阅模型（Qwen、GLM、DeepSeek、MiniMax、Kimi 等）以 OpenAI 对话形式供 magpie 使用，登录用阿里账号，积分桶与逐模型倍率都来自账号本身。"
+  }
+}
